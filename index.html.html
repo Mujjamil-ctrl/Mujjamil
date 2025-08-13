@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>India's IT Achievements</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #e0eafc, #cfdef3);
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #283593, #5c6bc0);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .achievement {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .achievement:hover {
+      transform: scale(1.02);
+    }
+
+    .achievement h2 {
+      background-color: #f3f4f6;
+      padding: 20px;
+      font-size: 1.5em;
+      color: #1a237e;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .achievement h2:hover {
+      background-color: #e8eaf6;
+    }
+
+    .content {
+      display: none;
+      padding: 20px;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .content img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .keypoints {
+      margin-bottom: 10px;
+    }
+
+    .keypoints li {
+      margin-left: 20px;
+      list-style-type: disc;
+      padding: 5px 0;
+    }
+
+    footer {
+      background-color: #283593;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+      .achievement h2 {
+        font-size: 1.2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>India’s Achievements in Information Technology</h1>
+    <p>Explore how India became a global digital powerhouse</p>
+  </header>
+
+  <section>
+    <!-- Template for Achievements -->
+    <div class="achievement">
+      <h2 onclick="toggleContent(this)">Global IT Services Hub</h2>
+      <div class="content">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/TCS_Logo.svg" alt="TCS Logo">
+        <ul class="keypoints">
+          <li>Largest exporter of IT services</li>
+          <li>Top companies: TCS, Infosys, Wipro</li>
+          <li>Clients include Fortune 500 firms</li>
+        </ul>
+        <p>India’s IT industry leads the world in software services and consulting. With a skilled workforce and cost-effective solutions, Indian companies support the digital infrastructure of global giants.</p>
+      </div>
+    </div>
+
+    <div class="achievement">
+      <h2 onclick="toggleContent(this)">Digital India Initiative</h2>
+      <div class="content">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Digital_India_logo.png" alt="Digital India Logo">
+        <ul class="keypoints">
+          <li>Launched in 2015</li>
+          <li>Promotes digital literacy and access</li>
+          <li>Enables e-governance</li>
+        </ul>
+        <p>This initiative transformed India into a digitally empowered society. Citizens now access services like healthcare, tax filing, and education online, bridging the urban-rural divide.</p>
+      </div>
+    </div>
+
+    <div class="achievement">
+      <h2 onclick="toggleContent(this)">Startup Ecosystem</h2>
+      <div class="content">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Bangalore_Skyline.jpg" alt="Bengaluru Startup Hub">
+        <ul class="keypoints">
+          <li>100+ unicorn startups</li>
+          <li>Bengaluru: India’s Silicon Valley</li>
+          <li>Focus on innovation</li>
+        </ul>
+        <p>India’s tech startup scene is booming, solving real-world problems in fintech, edtech, and healthtech. Government support and investor interest fuel this growth.</p>
+      </div>
+    </div>
+
+    <div class="achievement">
+      <h2 onclick="toggleContent(this)">Skilled Workforce</h2>
+      <div class="content">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Sundar_Pichai_WEF_2020.jpg" alt="Sundar Pichai">
+        <ul class="keypoints">
+          <li>Millions of IT graduates annually</li>
+          <li>Indian-origin CEOs in global tech</li>
+          <li>Strong presence in Silicon Valley</li>
+        </ul>
+        <p>India produces top tech talent, with professionals leading global companies like Google and Microsoft. The country’s engineers and developers are highly respected worldwide.</p>
+      </div>
+    </div>
+
+    <div class="achievement">
+      <h2 onclick="toggleContent(this)">Fintech Innovation</h2>
+      <div class="content">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/UPI_logo.png" alt="UPI Logo">
+        <ul class="keypoints">
+          <li>UPI revolutionized payments</li>
+          <li>Mobile banking for all</li>
+          <li>Financial inclusion</li>
+        </ul>
+        <p>India’s fintech revolution made digital payments accessible to everyone. UPI allows instant transactions, even for small vendors and rural users.</p>
+      </div>
+    </div>
+
+    <div class="achievement">
+      <h2 onclick="toggleContent(this)">AI & Cybersecurity</h2>
+      <div class="content">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Artificial_Intelligence_%26_Cybersecurity.jpg" alt="AI & Cybersecurity">
+        <ul class="keypoints">
+          <li>Investment in AI research</li>
+          <li>National cybersecurity strategy</li>
+          <li>Ethical tech development</li>
+        </ul>
+        <p>India is advancing in AI and cybersecurity, with initiatives to protect data and promote responsible innovation in healthcare, agriculture, and education.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Created by Mujjamil | College Project</p>
+  </footer>
+
+  <script>
+    function toggleContent(element) {
+      const content = element.nextElementSibling;
+      content.style.display = content.style.display === "block" ? "none" : "block";
+    }
+  </script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>India's IT Achievements</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --bg-light: #f9f9f9;
+      --bg-dark: #1e1e1e;
+      --text-light: #333;
+      --text-dark: #f9f9f9;
+      --accent: #4B0082;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-light);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    header {
+      background-color: var(--accent);
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.3s ease;
+    }
+
+    nav a:hover {
+      transform: scale(1.1);
+    }
+
+    .toggle-btn {
+      background-color: white;
+      color: var(--accent);
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .caption {
+      padding: 15px;
+      text-align: center;
+      color: var(--text-light);
+    }
+
+    /* Dark mode styles */
+    body.dark-mode {
+      background-color: var(--bg-dark);
+      color: var(--text-dark);
+    }
+
+    body.dark-mode .card {
+      background-color: #2c2c2c;
+    }
+
+    body.dark-mode .caption {
+      color: var(--text-dark);
+    }
+
+    body.dark-mode .toggle-btn {
+      background-color: var(--accent);
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>India's IT Achievements</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Gallery</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+    <button class="toggle-btn" onclick="toggleDarkMode()">🌙 Toggle Dark</button>
+  </header>
+
+  <div class="gallery">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Digital_India_logo.png" alt="Digital India Logo">
+      <div class="caption">Digital India Initiative</div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Bangalore_Skyline.jpg" alt="Bengaluru Tech Hub">
+      <div class="caption">Bengaluru – India’s Silicon Valley</div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/UPI_logo.png" alt="UPI Payment System">
+      <div class="caption">UPI – Revolution in Digital Payments</div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Sundar_Pichai_WEF_2020.jpg" alt="Sundar Pichai">
+      <div class="caption">Sundar Pichai – Global Tech Leader</div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Artificial_Intelligence_%26_Cybersecurity.jpg" alt="AI and Cybersecurity">
+      <div class="caption">AI & Cybersecurity Innovations</div>
+    </div>
+  </div>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark-mode');
+    }
+  </script>
+
+</body>
+</html>
